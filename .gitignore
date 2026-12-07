@@ -1,0 +1,25 @@
+
+# Generated dataset
+data/reviews.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model files
+*.pkl
+*.joblib
+
+# Editor settings
+.vscode/
+    
