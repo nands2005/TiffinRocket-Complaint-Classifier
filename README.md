@@ -109,9 +109,7 @@ Send the repository link and the video link with the submit link in your invitat
 Accuracy points come in steps, so a partial solution still earns points. Level 2 adds a bonus of 5.
 Working code you understand beats clever code you can't explain. Good luck.
 
-## Your notes
 
-_Write here._
 ## Your notes
 
 ### Project Overview
